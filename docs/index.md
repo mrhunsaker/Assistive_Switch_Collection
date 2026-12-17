@@ -52,3 +52,10 @@ These are community hardware projects with varying maturity, documentation quali
 - [Catalog maintenance guide](catalog-maintenance.md)
 - [Generated submodule inventory](https://github.com/mrhunsaker/Assistive_Switch_Collection/blob/main/README.md#submodules)
 - [Git submodule configuration](https://github.com/mrhunsaker/Assistive_Switch_Collection/blob/main/.gitmodules)
+
+
+## Maintaining and evaluating the catalog
+
+- [Catalog maintenance guide](catalog-maintenance.md)
+- [Generated submodule inventory](https://github.com/mrhunsaker/Assistive_Switch_Collection/blob/main/README.md#submodules)
+- [Git submodule configuration](https://github.com/mrhunsaker/Assistive_Switch_Collection/blob/main/.gitmodules)
