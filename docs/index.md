@@ -30,7 +30,8 @@ Review each upstream design for input type, number of inputs, output mode, mount
 
 ## Maintaining the catalog
 
-- [Catalog maintenance and evaluation guide](catalog-maintenance.md)
+- [Catalog maintenance guide](catalog-maintenance.md)
+- [Assistive switch evaluation worksheet](evaluation-worksheet.md)
 - [Submodule source list](https://github.com/mrhunsaker/Assistive_Switch_Collection/blob/main/submodules.csv)
 - [Submodule registration](https://github.com/mrhunsaker/Assistive_Switch_Collection/blob/main/.gitmodules)
 - [Generated project inventory](https://github.com/mrhunsaker/Assistive_Switch_Collection/blob/main/README.md#submodules)
