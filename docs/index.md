@@ -46,3 +46,9 @@ Add the upstream project as a submodule in the appropriate category, then update
 ## Important considerations
 
 These are community hardware projects with varying maturity, documentation quality, and licensing. Validate electrical compatibility and physical suitability for the intended user. A device that is appropriate for one person may not be appropriate for another; involve the user and relevant assistive-technology professionals in selection and testing.
+
+## Maintaining and evaluating the catalog
+
+- [Catalog maintenance guide](catalog-maintenance.md)
+- [Generated submodule inventory](https://github.com/mrhunsaker/Assistive_Switch_Collection/blob/main/README.md#submodules)
+- [Git submodule configuration](https://github.com/mrhunsaker/Assistive_Switch_Collection/blob/main/.gitmodules)
